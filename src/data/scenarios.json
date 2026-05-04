@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "statement": "Un bot en WhatsApp responde horarios de atención y preguntas frecuentes de una tienda.",
+    "correctAnswer": "chatbot",
+    "explanation": "Conversa y responde información, sin ejecutar tareas externas ni planificar."
+  },
+  {
+    "id": 2,
+    "statement": "Un sistema recibe correos con facturas, extrae los datos con IA y los registra automáticamente en una base de datos.",
+    "correctAnswer": "workflow",
+    "explanation": "Secuencia fija diseñada por un humano; la IA solo ocupa un paso del flujo."
+  },
+  {
+    "id": 3,
+    "statement": "Una herramienta te ayuda a redactar un informe: tú le dictas ideas y ella organiza, corrige y sugiere mejoras, pero tú decides qué enviar.",
+    "correctAnswer": "assistant",
+    "explanation": "El humano mantiene el control; la IA apoya la ejecución sin decidir por su cuenta."
+  },
+  {
+    "id": 4,
+    "statement": "Le dices a un sistema: «investiga los 5 mejores CRMs para mi empresa y entrégame un reporte comparativo». El sistema busca, filtra, compara y entrega el documento final.",
+    "correctAnswer": "agent",
+    "explanation": "Recibe una meta, planifica los pasos, usa herramientas por iniciativa y entrega un resultado terminado."
+  },
+  {
+    "id": 5,
+    "statement": "Cada día a las 8 a.m., un programa descarga los tipos de cambio, los procesa con un modelo de IA que detecta anomalías y envía un correo al equipo financiero.",
+    "correctAnswer": "workflow",
+    "explanation": "Proceso agendado con pasos fijos; la IA es un componente dentro del pipeline."
+  },
+  {
+    "id": 6,
+    "statement": "Un sistema monitorea tu calendario, detecta un conflicto de reuniones, contacta a los participantes, propone nuevos horarios y reagenda automáticamente.",
+    "correctAnswer": "agent",
+    "explanation": "Percibe, decide, actúa y se ajusta — todo sin instrucción humana paso a paso."
+  },
+  {
+    "id": 7,
+    "statement": "Un asistente de código sugiere completar una función mientras escribes, y tú aceptas o rechazas cada sugerencia.",
+    "correctAnswer": "assistant",
+    "explanation": "El humano decide qué aceptar; la IA no actúa por su cuenta."
+  },
+  {
+    "id": 8,
+    "statement": "Un bot en la web de un banco responde «¿cuál es mi saldo?» con un texto genérico desde un archivo de preguntas frecuentes, sin conectarse a tu cuenta.",
+    "correctAnswer": "chatbot",
+    "explanation": "Solo responde con información enlatada; no accede a sistemas ni ejecuta acciones."
+  },
+  {
+    "id": 9,
+    "statement": "En el sitio web de una universidad, un bot responde preguntas frecuentes sobre matrícula, horarios de clases y ubicación del campus.",
+    "correctAnswer": "chatbot",
+    "explanation": "Devuelve información desde una base fija; no accede a sistemas académicos ni ejecuta acciones."
+  },
+  {
+    "id": 10,
+    "statement": "Un bot de bienvenida en un servidor de Discord saluda a nuevos miembros y responde FAQs sobre las reglas del servidor.",
+    "correctAnswer": "chatbot",
+    "explanation": "Conversa y entrega información estática; no persigue metas ni modifica nada del servidor."
+  },
+  {
+    "id": 11,
+    "statement": "En el perfil de Instagram de un restaurante, un bot responde el menú, la dirección y los horarios cuando alguien escribe.",
+    "correctAnswer": "chatbot",
+    "explanation": "Responde datos preestablecidos en formato conversacional; no toma pedidos ni reserva mesas."
+  },
+  {
+    "id": 12,
+    "statement": "En la página de un hospital, un bot te dice qué especialidades hay disponibles y los pasos generales para pedir cita, pero no accede al sistema de agendamiento real.",
+    "correctAnswer": "chatbot",
+    "explanation": "Informa sobre procesos sin conectarse a sistemas reales; se queda en la conversación."
+  },
+  {
+    "id": 13,
+    "statement": "Un chatbot en una app de ejercicios responde dudas generales sobre nutrición y rutinas desde una base de artículos pre-escritos.",
+    "correctAnswer": "chatbot",
+    "explanation": "Entrega contenido pre-redactado. No personaliza, no planifica, no ejecuta."
+  },
+  {
+    "id": 14,
+    "statement": "En un portal de empleos, un bot ofrece consejos genéricos sobre cómo preparar una entrevista laboral.",
+    "correctAnswer": "chatbot",
+    "explanation": "Repite consejos desde una base fija; no ayuda a hacer una tarea concreta del usuario."
+  },
+  {
+    "id": 15,
+    "statement": "En la web de un museo, un chatbot explica la historia de las piezas y responde preguntas frecuentes de los visitantes.",
+    "correctAnswer": "chatbot",
+    "explanation": "Conversa y entrega información; no ejecuta acciones como vender entradas o reservar visitas guiadas."
+  },
+  {
+    "id": 16,
+    "statement": "Una herramienta resume artículos largos: tú pegas el texto y ella te devuelve un resumen; tú decides si usarlo.",
+    "correctAnswer": "assistant",
+    "explanation": "Ejecuta una tarea bajo tu orden directa y te entrega el resultado; el control queda contigo."
+  },
+  {
+    "id": 17,
+    "statement": "Un asistente de redacción te propone tres opciones de título para tu artículo; tú eliges cuál te gusta más.",
+    "correctAnswer": "assistant",
+    "explanation": "Sugiere alternativas; la decisión sigue siendo del humano."
+  },
+  {
+    "id": 18,
+    "statement": "Un asistente reescribe tu borrador de correo para hacerlo más formal, y tú decides si enviarlo como está o editarlo.",
+    "correctAnswer": "assistant",
+    "explanation": "Propone una versión mejorada; no envía nada por iniciativa propia."
+  },
+  {
+    "id": 19,
+    "statement": "Un traductor interactivo al que le pegas un párrafo y te da la traducción; puedes editarla antes de usarla.",
+    "correctAnswer": "assistant",
+    "explanation": "Responde a una tarea puntual que tú le pediste; no planifica ni toma iniciativa."
+  },
+  {
+    "id": 20,
+    "statement": "Un asistente de correo te sugiere una respuesta breve para un email recibido; tú la revisas y envías.",
+    "correctAnswer": "assistant",
+    "explanation": "Propone, no ejecuta. El control del envío queda en el humano."
+  },
+  {
+    "id": 21,
+    "statement": "Un asistente de análisis te muestra gráficos cuando le describes qué quieres ver sobre tus datos de ventas, pero no guarda ni modifica nada sin tu orden.",
+    "correctAnswer": "assistant",
+    "explanation": "Responde a lo que pides; actúa solo bajo tu instrucción directa."
+  },
+  {
+    "id": 22,
+    "statement": "Un asistente de diseño te propone paletas de colores cuando le describes el estilo de tu marca.",
+    "correctAnswer": "assistant",
+    "explanation": "Sugiere bajo tu pedido; no toma decisiones sobre tu marca por sí mismo."
+  },
+  {
+    "id": 23,
+    "statement": "Cada vez que un cliente llena un formulario web, un proceso automático clasifica el tipo de solicitud con IA y lo asigna al equipo correspondiente.",
+    "correctAnswer": "workflow",
+    "explanation": "Pipeline fijo: recibir → clasificar → asignar. La IA es un componente del proceso."
+  },
+  {
+    "id": 24,
+    "statement": "Un sistema procesa las fotos subidas a una plataforma: detecta caras, genera miniaturas y las guarda automáticamente con metadatos.",
+    "correctAnswer": "workflow",
+    "explanation": "Secuencia predefinida que se dispara al subir una foto; el camino ya fue diseñado."
+  },
+  {
+    "id": 25,
+    "statement": "Al recibir la transcripción de una llamada de atención al cliente, un proceso automático la analiza, etiqueta el sentimiento y la guarda en el CRM.",
+    "correctAnswer": "workflow",
+    "explanation": "Cada llamada sigue el mismo flujo fijo; no hay decisiones abiertas ni iteración."
+  },
+  {
+    "id": 26,
+    "statement": "Cuando llega un nuevo candidato a una plataforma de reclutamiento, se ejecuta una revisión automática del CV con IA y se le asigna un puntaje.",
+    "correctAnswer": "workflow",
+    "explanation": "Flujo rígido: llega CV → IA evalúa → se asigna puntaje. El mismo camino para todos."
+  },
+  {
+    "id": 27,
+    "statement": "Un pipeline automático traduce todos los artículos nuevos del blog al inglés y los publica en la versión internacional del sitio.",
+    "correctAnswer": "workflow",
+    "explanation": "Trigger automático con pasos fijos diseñados por humanos: nuevo artículo → traducir → publicar."
+  },
+  {
+    "id": 28,
+    "statement": "Un proceso diario descarga las reseñas de Google Maps del negocio, las resume con IA y envía un reporte por correo al equipo de marketing.",
+    "correctAnswer": "workflow",
+    "explanation": "Pipeline agendado con pasos predefinidos; no decide qué hacer si algo sale distinto."
+  },
+  {
+    "id": 29,
+    "statement": "Un sistema al que le dices «consígueme el vuelo más económico a Cusco la próxima semana» busca en varias aerolíneas, compara, filtra y te presenta las tres mejores opciones.",
+    "correctAnswer": "agent",
+    "explanation": "Recibe una meta, decide qué aerolíneas consultar y cómo filtrar; entrega un resultado terminado."
+  },
+  {
+    "id": 30,
+    "statement": "Un agente al que le pides «ayúdame a resolver este bug» lee el repositorio, busca referencias, prueba hipótesis y propone un fix con su explicación.",
+    "correctAnswer": "agent",
+    "explanation": "Planifica la investigación, usa herramientas del repo por iniciativa e itera sobre hipótesis."
+  },
+  {
+    "id": 31,
+    "statement": "Un asistente personal al que le dices «prepárame para la reunión del jueves con el cliente X» revisa correos previos, contratos, noticias recientes y arma un resumen completo.",
+    "correctAnswer": "agent",
+    "explanation": "Decide qué fuentes consultar y cómo sintetizar, sin instrucciones paso a paso."
+  },
+  {
+    "id": 32,
+    "statement": "Un sistema al que le das «compra estos cinco libros al mejor precio posible» revisa varias tiendas, compara precios y completa la compra.",
+    "correctAnswer": "agent",
+    "explanation": "Define su propio plan de compra: comparar, elegir y ejecutar, con autonomía dentro de la meta."
+  },
+  {
+    "id": 33,
+    "statement": "Un agente al que le pides «organiza mi bandeja de entrada» clasifica, archiva y responde correos simples sin consultarte paso a paso.",
+    "correctAnswer": "agent",
+    "explanation": "Actúa sobre correos reales con juicio propio: decide qué responder, archivar o priorizar."
+  },
+  {
+    "id": 34,
+    "statement": "Un sistema al que le dices «encuentra 3 clientes potenciales para este mes» busca en LinkedIn, cruza con criterios de tu negocio y los contacta por ti.",
+    "correctAnswer": "agent",
+    "explanation": "Busca, filtra y ejecuta contacto; decide qué herramientas y criterios usar para cumplir la meta."
+  },
+  {
+    "id": 35,
+    "statement": "Un agente al que le pides «optimiza mis gastos de suscripciones» revisa tus transacciones, identifica cobros duplicados o servicios sin uso y sugiere cancelaciones.",
+    "correctAnswer": "agent",
+    "explanation": "Analiza, detecta patrones y propone acciones concretas; no sigue un guion fijo."
+  }
+]

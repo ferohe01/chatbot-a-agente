@@ -1,0 +1,577 @@
+[
+  {
+    "id": 1,
+    "type": "multiple_choice",
+    "question": "¿Cuál es la principal diferencia entre un asistente inteligente y un agente con autonomía?",
+    "options": [
+      { "id": "a", "text": "El asistente usa IA y el agente no." },
+      { "id": "b", "text": "El agente puede conectarse a internet y el asistente no." },
+      { "id": "c", "text": "El asistente opera bajo dirección humana constante; el agente recibe una meta y decide los pasos." },
+      { "id": "d", "text": "No hay diferencia real entre ambos." }
+    ],
+    "correctAnswer": "c",
+    "relatedConcept": "agent",
+    "feedback": {
+      "correct": "Exacto. La clave está en quién decide los pasos: en el asistente, el humano; en el agente, el sistema.",
+      "incorrect": "Recuerda que ambos pueden usar IA. La diferencia no está en la tecnología, sino en la autonomía de decisión."
+    }
+  },
+  {
+    "id": 2,
+    "type": "true_false",
+    "question": "Un chatbot siempre tiene capacidad para ejecutar acciones en sistemas externos.",
+    "options": [
+      { "id": "true", "text": "Verdadero" },
+      { "id": "false", "text": "Falso" }
+    ],
+    "correctAnswer": "false",
+    "relatedConcept": "chatbot",
+    "feedback": {
+      "correct": "Bien. Un chatbot clásico conversa y responde, pero no ejecuta. Cuando un sistema sí ejecuta y decide qué hacer, ya se parece más a un asistente o a un agente.",
+      "incorrect": "Un chatbot conversa y responde, pero no necesariamente ejecuta acciones externas. Si lo hace, probablemente estamos ante otra categoría."
+    }
+  },
+  {
+    "id": 3,
+    "type": "case_study",
+    "question": "«Una empresa implementa un sistema que, al recibir un pedido, verifica el inventario; si hay stock lo procesa, y si no, escala al equipo humano.» ¿Qué es?",
+    "options": [
+      { "id": "a", "text": "Chatbot" },
+      { "id": "b", "text": "Asistente inteligente" },
+      { "id": "c", "text": "Workflow con IA" },
+      { "id": "d", "text": "Agente con autonomía" }
+    ],
+    "correctAnswer": "c",
+    "relatedConcept": "workflow",
+    "feedback": {
+      "correct": "Correcto. Es un flujo con lógica predefinida y ramas fijas — no decide por sí mismo, solo ejecuta las reglas diseñadas.",
+      "incorrect": "Aunque tiene decisiones (if/else), fueron programadas previamente. Un agente decidiría qué hacer ante una situación nueva; este solo sigue reglas."
+    }
+  },
+  {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "¿Cuál de estas NO es una característica típica de un agente con autonomía?",
+    "options": [
+      { "id": "a", "text": "Usa herramientas para cumplir su meta." },
+      { "id": "b", "text": "Ajusta su plan según los resultados." },
+      { "id": "c", "text": "Espera instrucciones paso a paso del usuario." },
+      { "id": "d", "text": "Requiere mínima intervención humana." }
+    ],
+    "correctAnswer": "c",
+    "relatedConcept": "agent",
+    "feedback": {
+      "correct": "Bien. Esperar instrucciones paso a paso es propio de un asistente, no de un agente.",
+      "incorrect": "Un agente se caracteriza precisamente por no necesitar instrucciones paso a paso. Revisa esa diferencia."
+    }
+  },
+  {
+    "id": 5,
+    "type": "true_false",
+    "question": "Un workflow con IA puede incluir un modelo de lenguaje como uno de sus pasos.",
+    "options": [
+      { "id": "true", "text": "Verdadero" },
+      { "id": "false", "text": "Falso" }
+    ],
+    "correctAnswer": "true",
+    "relatedConcept": "workflow",
+    "feedback": {
+      "correct": "Sí. El workflow es el «recipiente»; la IA puede ser uno de sus ingredientes dentro de un orden fijo.",
+      "incorrect": "Sí puede. El workflow es el recipiente; la IA puede ser uno de sus ingredientes dentro de un orden fijo."
+    }
+  },
+  {
+    "id": 6,
+    "type": "case_study",
+    "question": "«Un usuario le dice a su app: ‹consígueme toda la información para mi declaración de impuestos de este año›. El sistema accede a sus correos, descarga documentos, los clasifica, hace los cálculos y arma el borrador.» ¿Qué es?",
+    "options": [
+      { "id": "a", "text": "Chatbot" },
+      { "id": "b", "text": "Asistente inteligente" },
+      { "id": "c", "text": "Workflow con IA" },
+      { "id": "d", "text": "Agente con autonomía" }
+    ],
+    "correctAnswer": "d",
+    "relatedConcept": "agent",
+    "feedback": {
+      "correct": "Correcto. Recibe una meta amplia y decide los pasos para cumplirla, usando herramientas por iniciativa.",
+      "incorrect": "Fíjate que el sistema decide qué correos abrir, qué documentos son relevantes y cómo armar el borrador. Eso es planificación propia, típica de un agente."
+    }
+  },
+  {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "Ordena de MAYOR a menor nivel de intervención humana típica:",
+    "options": [
+      { "id": "a", "text": "Chatbot > Asistente > Workflow > Agente" },
+      { "id": "b", "text": "Agente > Workflow > Asistente > Chatbot" },
+      { "id": "c", "text": "Workflow > Chatbot > Agente > Asistente" },
+      { "id": "d", "text": "Asistente > Agente > Chatbot > Workflow" }
+    ],
+    "correctAnswer": "a",
+    "relatedConcept": null,
+    "feedback": {
+      "correct": "Bien. El chatbot requiere que el humano dirija cada turno; el asistente, que valide cada paso; el workflow, solo configurarlo una vez; el agente, solo supervisarlo.",
+      "incorrect": "Piensa: ¿en cuál el humano tiene que hablar más seguido? Ese es el de mayor intervención. El chatbot depende del usuario en cada turno."
+    }
+  },
+  {
+    "id": 8,
+    "type": "true_false",
+    "question": "Si un sistema usa GPT-4 (o cualquier modelo potente), automáticamente es un agente con autonomía.",
+    "options": [
+      { "id": "true", "text": "Verdadero" },
+      { "id": "false", "text": "Falso" }
+    ],
+    "correctAnswer": "false",
+    "relatedConcept": "agent",
+    "feedback": {
+      "correct": "Exacto. El modelo no define la categoría. Un chatbot puede usar GPT-4 y seguir siendo chatbot. Lo que importa es qué hace el sistema, no qué motor usa por dentro.",
+      "incorrect": "El modelo que use un sistema no lo convierte en agente. La categoría depende del comportamiento: autonomía, planificación y uso de herramientas."
+    }
+  },
+  {
+    "id": 9,
+    "type": "multiple_choice",
+    "question": "¿Qué distingue un workflow con IA de un agente con autonomía?",
+    "options": [
+      { "id": "a", "text": "El workflow tiene pasos predefinidos; el agente decide los pasos dinámicamente." },
+      { "id": "b", "text": "El workflow no usa IA; el agente sí." },
+      { "id": "c", "text": "El agente es más simple que el workflow." },
+      { "id": "d", "text": "No hay diferencia real." }
+    ],
+    "correctAnswer": "a",
+    "relatedConcept": "agent",
+    "feedback": {
+      "correct": "Exacto. Los dos pueden usar IA y ejecutar tareas; la diferencia está en quién decidió la ruta.",
+      "incorrect": "Ambos usan IA y ambos ejecutan tareas. La verdadera diferencia está en si los pasos fueron diseñados antes o se deciden sobre la marcha."
+    }
+  },
+  {
+    "id": 10,
+    "type": "case_study",
+    "question": "«Spotify te recomienda canciones según tu historial: un modelo procesa tus gustos y cada lunes aparece una playlist nueva automáticamente.» ¿Qué es?",
+    "options": [
+      { "id": "a", "text": "Chatbot" },
+      { "id": "b", "text": "Asistente inteligente" },
+      { "id": "c", "text": "Workflow con IA" },
+      { "id": "d", "text": "Agente con autonomía" }
+    ],
+    "correctAnswer": "c",
+    "relatedConcept": "workflow",
+    "feedback": {
+      "correct": "Correcto. Es un pipeline recurrente con un paso de IA (recomendación). No conversa, no recibe metas nuevas, no planifica — solo ejecuta un flujo predefinido.",
+      "incorrect": "No conversa con el usuario ni recibe metas abiertas. Cada lunes ejecuta el mismo flujo: leer historial → calcular recomendación → publicar playlist. Eso es un workflow."
+    }
+  },
+  {
+    "id": 11,
+    "type": "multiple_choice",
+    "question": "¿Cuál de estas afirmaciones describe mejor a un agente con autonomía?",
+    "options": [
+      { "id": "a", "text": "Responde cada pregunta del usuario." },
+      { "id": "b", "text": "Espera instrucciones paso a paso antes de actuar." },
+      { "id": "c", "text": "Recibe una meta y decide por sí mismo los pasos para cumplirla." },
+      { "id": "d", "text": "Solo ejecuta flujos diseñados previamente por humanos." }
+    ],
+    "correctAnswer": "c",
+    "relatedConcept": "agent",
+    "feedback": {
+      "correct": "Exacto. La autonomía para decidir los pasos es la esencia del agente.",
+      "incorrect": "Un agente no espera órdenes paso a paso ni solo responde preguntas: define su propio plan ante una meta."
+    }
+  },
+  {
+    "id": 12,
+    "type": "multiple_choice",
+    "question": "Un equipo quiere automatizar: recibir un correo → extraer datos con IA → validar contra la base → responder al cliente. ¿Qué están construyendo?",
+    "options": [
+      { "id": "a", "text": "Un chatbot" },
+      { "id": "b", "text": "Un asistente inteligente" },
+      { "id": "c", "text": "Un workflow con IA" },
+      { "id": "d", "text": "Un agente con autonomía" }
+    ],
+    "correctAnswer": "c",
+    "relatedConcept": "workflow",
+    "feedback": {
+      "correct": "Correcto. El flujo de pasos ya está diseñado; la IA solo ejecuta algunos de ellos.",
+      "incorrect": "Los pasos ya están definidos: recibir → extraer → validar → responder. Eso es un workflow con IA."
+    }
+  },
+  {
+    "id": 13,
+    "type": "multiple_choice",
+    "question": "Si construyes algo que conversa, responde preguntas desde un banco de información fijo, y no ejecuta nada en sistemas externos, estás construyendo…",
+    "options": [
+      { "id": "a", "text": "Un chatbot" },
+      { "id": "b", "text": "Un asistente inteligente" },
+      { "id": "c", "text": "Un workflow con IA" },
+      { "id": "d", "text": "Un agente con autonomía" }
+    ],
+    "correctAnswer": "a",
+    "relatedConcept": "chatbot",
+    "feedback": {
+      "correct": "Correcto. Conversar + responder + no ejecutar = chatbot clásico.",
+      "incorrect": "Si no ejecuta ni planifica, solo conversa — ese es un chatbot."
+    }
+  },
+  {
+    "id": 14,
+    "type": "multiple_choice",
+    "question": "¿Cuál de estas NO es una característica típica de un chatbot?",
+    "options": [
+      { "id": "a", "text": "Responde preguntas frecuentes." },
+      { "id": "b", "text": "Mantiene una conversación en texto." },
+      { "id": "c", "text": "Planifica acciones a varios pasos para alcanzar una meta." },
+      { "id": "d", "text": "Vive en una sesión de chat." }
+    ],
+    "correctAnswer": "c",
+    "relatedConcept": "chatbot",
+    "feedback": {
+      "correct": "Bien. Planificar múltiples pasos es propio del agente, no del chatbot.",
+      "incorrect": "Un chatbot conversa y responde; no planifica secuencias de acciones para una meta."
+    }
+  },
+  {
+    "id": 15,
+    "type": "multiple_choice",
+    "question": "Un desarrollador quiere un sistema que, dado un ticket de soporte, decida si responderlo directamente, escalarlo o pedirle más información al cliente, sin seguir un orden fijo. ¿Qué está diseñando?",
+    "options": [
+      { "id": "a", "text": "Un chatbot" },
+      { "id": "b", "text": "Un asistente inteligente" },
+      { "id": "c", "text": "Un workflow con IA" },
+      { "id": "d", "text": "Un agente con autonomía" }
+    ],
+    "correctAnswer": "d",
+    "relatedConcept": "agent",
+    "feedback": {
+      "correct": "Correcto. Decidir el próximo paso según la situación, sin guion fijo, es la firma del agente.",
+      "incorrect": "El sistema decide dinámicamente qué hacer en cada ticket: esa decisión en el momento es autonomía."
+    }
+  },
+  {
+    "id": 16,
+    "type": "multiple_choice",
+    "question": "En un asistente inteligente típico, ¿quién toma la decisión final sobre el resultado?",
+    "options": [
+      { "id": "a", "text": "La IA, con absoluta autonomía." },
+      { "id": "b", "text": "El usuario humano." },
+      { "id": "c", "text": "Un administrador del sistema." },
+      { "id": "d", "text": "Otro agente supervisor." }
+    ],
+    "correctAnswer": "b",
+    "relatedConcept": "assistant",
+    "feedback": {
+      "correct": "Correcto. El asistente propone; el humano decide.",
+      "incorrect": "En un asistente, el humano es quien aprueba o rechaza. Esa es justamente la diferencia con un agente."
+    }
+  },
+  {
+    "id": 17,
+    "type": "multiple_choice",
+    "question": "¿Qué tipo de sistema describirías como «una línea de ensamblaje donde la IA hace una parte del trabajo»?",
+    "options": [
+      { "id": "a", "text": "Chatbot" },
+      { "id": "b", "text": "Asistente inteligente" },
+      { "id": "c", "text": "Workflow con IA" },
+      { "id": "d", "text": "Agente con autonomía" }
+    ],
+    "correctAnswer": "c",
+    "relatedConcept": "workflow",
+    "feedback": {
+      "correct": "Correcto. Esa imagen captura exactamente lo que es un workflow con IA.",
+      "incorrect": "La analogía de «línea de ensamblaje» describe un proceso con pasos fijos — eso es un workflow."
+    }
+  },
+  {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "¿Cuál es la característica más distintiva de un agente autónomo?",
+    "options": [
+      { "id": "a", "text": "Que use un modelo de lenguaje grande." },
+      { "id": "b", "text": "Que tenga acceso a internet." },
+      { "id": "c", "text": "Que decida dinámicamente los pasos para alcanzar su meta." },
+      { "id": "d", "text": "Que use aprendizaje automático." }
+    ],
+    "correctAnswer": "c",
+    "relatedConcept": "agent",
+    "feedback": {
+      "correct": "Exacto. La autonomía en decidir los pasos — no la tecnología — es lo que define a un agente.",
+      "incorrect": "Muchos sistemas tienen LLM o acceso a internet. Lo que define al agente es decidir sus propios pasos."
+    }
+  },
+  {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "¿Cuándo dirías que un sistema deja de ser un chatbot y pasa a ser un asistente inteligente?",
+    "options": [
+      { "id": "a", "text": "Cuando usa un modelo de IA más potente." },
+      { "id": "b", "text": "Cuando empieza a ayudar a completar tareas concretas del usuario, no solo responder preguntas." },
+      { "id": "c", "text": "Cuando se conecta a internet." },
+      { "id": "d", "text": "Cuando tiene una interfaz de chat más moderna." }
+    ],
+    "correctAnswer": "b",
+    "relatedConcept": "assistant",
+    "feedback": {
+      "correct": "Exacto. La transición clave es cuando deja de solo conversar y empieza a ayudar en tareas bajo dirección humana.",
+      "incorrect": "La tecnología o la interfaz no cambian la categoría. Lo que importa es si el sistema pasa a ayudar en tareas concretas."
+    }
+  },
+  {
+    "id": 20,
+    "type": "true_false",
+    "question": "Un asistente inteligente puede tomar decisiones importantes sin consultar al usuario.",
+    "options": [
+      { "id": "true", "text": "Verdadero" },
+      { "id": "false", "text": "Falso" }
+    ],
+    "correctAnswer": "false",
+    "relatedConcept": "assistant",
+    "feedback": {
+      "correct": "Correcto. Un asistente sugiere y ejecuta bajo tu instrucción; no toma decisiones autónomas por ti.",
+      "incorrect": "El asistente no toma decisiones relevantes por iniciativa propia — esa autonomía pertenece al agente."
+    }
+  },
+  {
+    "id": 21,
+    "type": "true_false",
+    "question": "Un workflow con IA puede seguir funcionando sin intervención humana una vez configurado.",
+    "options": [
+      { "id": "true", "text": "Verdadero" },
+      { "id": "false", "text": "Falso" }
+    ],
+    "correctAnswer": "true",
+    "relatedConcept": "workflow",
+    "feedback": {
+      "correct": "Sí. El workflow, una vez diseñado, se ejecuta automáticamente sin intervención humana continua.",
+      "incorrect": "Un workflow está pensado precisamente para ejecutarse solo, sin participación humana recurrente."
+    }
+  },
+  {
+    "id": 22,
+    "type": "true_false",
+    "question": "Un agente autónomo puede usar múltiples herramientas externas según lo requiera su meta.",
+    "options": [
+      { "id": "true", "text": "Verdadero" },
+      { "id": "false", "text": "Falso" }
+    ],
+    "correctAnswer": "true",
+    "relatedConcept": "agent",
+    "feedback": {
+      "correct": "Correcto. Usar herramientas por iniciativa es parte esencial del comportamiento de un agente.",
+      "incorrect": "Sí puede. El uso de herramientas por decisión propia es una característica central del agente."
+    }
+  },
+  {
+    "id": 23,
+    "type": "true_false",
+    "question": "Todos los sistemas que usan IA son agentes autónomos.",
+    "options": [
+      { "id": "true", "text": "Verdadero" },
+      { "id": "false", "text": "Falso" }
+    ],
+    "correctAnswer": "false",
+    "relatedConcept": "agent",
+    "feedback": {
+      "correct": "Correcto. El uso de IA no convierte nada en agente; la autonomía de decisión sí.",
+      "incorrect": "No. Un chatbot, un workflow o un asistente pueden usar IA sin ser agentes."
+    }
+  },
+  {
+    "id": 24,
+    "type": "true_false",
+    "question": "Un chatbot bien diseñado puede planificar una serie de pasos para resolver un problema complejo.",
+    "options": [
+      { "id": "true", "text": "Verdadero" },
+      { "id": "false", "text": "Falso" }
+    ],
+    "correctAnswer": "false",
+    "relatedConcept": "chatbot",
+    "feedback": {
+      "correct": "Correcto. Planificar pasos es propio de agentes, no de chatbots.",
+      "incorrect": "Un chatbot conversa y responde; la planificación de pasos es del agente."
+    }
+  },
+  {
+    "id": 25,
+    "type": "true_false",
+    "question": "En un agente autónomo, el humano no define ningún límite ni objetivo.",
+    "options": [
+      { "id": "true", "text": "Verdadero" },
+      { "id": "false", "text": "Falso" }
+    ],
+    "correctAnswer": "false",
+    "relatedConcept": "agent",
+    "feedback": {
+      "correct": "Correcto. El agente opera dentro de los límites y metas que el humano le asigna.",
+      "incorrect": "El humano siempre define la meta y los límites; el agente decide los pasos dentro de eso."
+    }
+  },
+  {
+    "id": 26,
+    "type": "true_false",
+    "question": "Un mismo sistema puede evolucionar de chatbot a asistente y luego a agente, según las capacidades que le agregues.",
+    "options": [
+      { "id": "true", "text": "Verdadero" },
+      { "id": "false", "text": "Falso" }
+    ],
+    "correctAnswer": "true",
+    "relatedConcept": null,
+    "feedback": {
+      "correct": "Correcto. Las categorías describen comportamientos; un sistema puede cambiar de categoría al agregarle planificación, ejecución o autonomía.",
+      "incorrect": "Sí es posible. Las categorías no son fijas: dependen del comportamiento actual del sistema, que puede evolucionar."
+    }
+  },
+  {
+    "id": 27,
+    "type": "case_study",
+    "question": "«Una escuela implementa un sistema que recibe el trabajo de un estudiante, lo revisa con IA, detecta posibles copias, genera un reporte y se lo envía al profesor.» ¿Qué es?",
+    "options": [
+      { "id": "a", "text": "Chatbot" },
+      { "id": "b", "text": "Asistente inteligente" },
+      { "id": "c", "text": "Workflow con IA" },
+      { "id": "d", "text": "Agente con autonomía" }
+    ],
+    "correctAnswer": "c",
+    "relatedConcept": "workflow",
+    "feedback": {
+      "correct": "Correcto. Es un flujo fijo: recibir → revisar → reportar → enviar.",
+      "incorrect": "Los pasos son rígidos y siempre iguales ante cualquier trabajo; eso es un workflow."
+    }
+  },
+  {
+    "id": 28,
+    "type": "case_study",
+    "question": "«Una herramienta a la que le dices ‹crea un plan de dieta para esta semana› te presenta un plan basado en los gustos que tú ya le configuraste; tú decides si seguirlo.» ¿Qué es?",
+    "options": [
+      { "id": "a", "text": "Chatbot" },
+      { "id": "b", "text": "Asistente inteligente" },
+      { "id": "c", "text": "Workflow con IA" },
+      { "id": "d", "text": "Agente con autonomía" }
+    ],
+    "correctAnswer": "b",
+    "relatedConcept": "assistant",
+    "feedback": {
+      "correct": "Correcto. Te propone; tú decides. Esa es la dinámica del asistente.",
+      "incorrect": "Propone un plan bajo tu pedido y el control sigue siendo tuyo — eso es un asistente."
+    }
+  },
+  {
+    "id": 29,
+    "type": "case_study",
+    "question": "«En el sitio de un hospital, un bot te informa qué especialidades hay y los horarios de atención, pero no te permite agendar cita ni acceder a tu historia clínica.» ¿Qué es?",
+    "options": [
+      { "id": "a", "text": "Chatbot" },
+      { "id": "b", "text": "Asistente inteligente" },
+      { "id": "c", "text": "Workflow con IA" },
+      { "id": "d", "text": "Agente con autonomía" }
+    ],
+    "correctAnswer": "a",
+    "relatedConcept": "chatbot",
+    "feedback": {
+      "correct": "Correcto. Informa pero no ejecuta — es un chatbot puro.",
+      "incorrect": "Solo conversa y entrega información sin ejecutar acciones. Eso es un chatbot."
+    }
+  },
+  {
+    "id": 30,
+    "type": "case_study",
+    "question": "«Un sistema recibe como instrucción ‹haz crecer mi lista de correo este mes›. Diseña campañas, publica anuncios, analiza respuestas y ajusta la estrategia según lo que funciona mejor.» ¿Qué es?",
+    "options": [
+      { "id": "a", "text": "Chatbot" },
+      { "id": "b", "text": "Asistente inteligente" },
+      { "id": "c", "text": "Workflow con IA" },
+      { "id": "d", "text": "Agente con autonomía" }
+    ],
+    "correctAnswer": "d",
+    "relatedConcept": "agent",
+    "feedback": {
+      "correct": "Correcto. Meta abierta + planificación + iteración + uso de herramientas = agente.",
+      "incorrect": "Define estrategia propia, itera con resultados y usa múltiples herramientas. Esa es autonomía agéntica."
+    }
+  },
+  {
+    "id": 31,
+    "type": "case_study",
+    "question": "«Usas una app que genera variaciones de tu foto de perfil: subes la foto, eliges un estilo y te devuelve 4 opciones. Tú eliges cuál usar.» ¿Qué es?",
+    "options": [
+      { "id": "a", "text": "Chatbot" },
+      { "id": "b", "text": "Asistente inteligente" },
+      { "id": "c", "text": "Workflow con IA" },
+      { "id": "d", "text": "Agente con autonomía" }
+    ],
+    "correctAnswer": "b",
+    "relatedConcept": "assistant",
+    "feedback": {
+      "correct": "Correcto. Ejecuta una tarea bajo tu instrucción; tú decides qué usar.",
+      "incorrect": "Te da opciones y tú decides. No conversa ni planifica metas: asiste bajo tu pedido."
+    }
+  },
+  {
+    "id": 32,
+    "type": "case_study",
+    "question": "«Una empresa conecta su CRM con un sistema que, cada noche, revisa todos los leads nuevos, los clasifica por industria y asigna a un vendedor según reglas fijas.» ¿Qué es?",
+    "options": [
+      { "id": "a", "text": "Chatbot" },
+      { "id": "b", "text": "Asistente inteligente" },
+      { "id": "c", "text": "Workflow con IA" },
+      { "id": "d", "text": "Agente con autonomía" }
+    ],
+    "correctAnswer": "c",
+    "relatedConcept": "workflow",
+    "feedback": {
+      "correct": "Correcto. Proceso agendado, pasos fijos, reglas predefinidas — un workflow clásico.",
+      "incorrect": "Cada noche se ejecuta el mismo proceso con reglas fijas. Eso es un workflow, no un agente."
+    }
+  },
+  {
+    "id": 33,
+    "type": "case_study",
+    "question": "«Le dices a tu computadora ‹organízame un cumpleaños sorpresa para mi pareja el 15 del próximo mes con un presupuesto de $300›. El sistema investiga opciones de lugar, envía invitaciones, hace reservas y te consulta solo lo crítico.» ¿Qué es?",
+    "options": [
+      { "id": "a", "text": "Chatbot" },
+      { "id": "b", "text": "Asistente inteligente" },
+      { "id": "c", "text": "Workflow con IA" },
+      { "id": "d", "text": "Agente con autonomía" }
+    ],
+    "correctAnswer": "d",
+    "relatedConcept": "agent",
+    "feedback": {
+      "correct": "Correcto. Meta amplia, decisiones propias, uso de múltiples herramientas — es un agente con autonomía.",
+      "incorrect": "Recibe una meta abierta y decide los pasos por sí mismo. Esa es la firma del agente."
+    }
+  },
+  {
+    "id": 34,
+    "type": "case_study",
+    "question": "«Un sitio web tiene un ‹asistente virtual› que te recibe y responde preguntas como ‹cómo hago una devolución› desde un archivo pre-escrito de FAQs.» ¿Qué es?",
+    "options": [
+      { "id": "a", "text": "Chatbot" },
+      { "id": "b", "text": "Asistente inteligente" },
+      { "id": "c", "text": "Workflow con IA" },
+      { "id": "d", "text": "Agente con autonomía" }
+    ],
+    "correctAnswer": "a",
+    "relatedConcept": "chatbot",
+    "feedback": {
+      "correct": "Correcto. El nombre «asistente virtual» es marketing; si solo responde desde un FAQ, es un chatbot.",
+      "incorrect": "El nombre puede ser engañoso. Si solo conversa y responde desde información fija, es un chatbot."
+    }
+  },
+  {
+    "id": 35,
+    "type": "case_study",
+    "question": "«Un estudiante usa una herramienta que, al pegarle un tema, le genera un esquema para su ensayo con puntos principales y sub-puntos. Él decide qué mantener y cómo desarrollarlos.» ¿Qué es?",
+    "options": [
+      { "id": "a", "text": "Chatbot" },
+      { "id": "b", "text": "Asistente inteligente" },
+      { "id": "c", "text": "Workflow con IA" },
+      { "id": "d", "text": "Agente con autonomía" }
+    ],
+    "correctAnswer": "b",
+    "relatedConcept": "assistant",
+    "feedback": {
+      "correct": "Correcto. Sugiere estructura; el estudiante decide qué hacer con ella — rol de asistente.",
+      "incorrect": "La herramienta propone, el estudiante decide. Esa es la marca del asistente inteligente."
+    }
+  }
+]

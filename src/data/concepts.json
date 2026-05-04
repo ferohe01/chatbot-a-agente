@@ -1,0 +1,110 @@
+[
+  {
+    "id": "chatbot",
+    "name": "Chatbot",
+    "color": "blue",
+    "icon": "💬",
+    "definition": "Sistema conversacional que responde preguntas y mantiene diálogo con el usuario, pero no ejecuta tareas complejas ni decide por su cuenta.",
+    "characteristics": [
+      "Conversa y responde en texto",
+      "Usa patrones o información preexistente",
+      "Vive en una sesión de chat"
+    ],
+    "notThat": [
+      "No ejecuta acciones en sistemas externos",
+      "No planifica ni persigue metas propias",
+      "No aprende a lo largo de la interacción"
+    ],
+    "example": "Bot de WhatsApp de una tienda que responde horarios, precios y preguntas frecuentes.",
+    "analogy": "Un recepcionista que responde preguntas detrás de un mostrador, pero no puede moverse de ahí.",
+    "matrix": {
+      "autonomy": "Ninguna",
+      "toolUse": "No usa",
+      "planning": "No planifica",
+      "humanIntervention": "Constante (dialoga turno a turno)",
+      "taskExecution": "No ejecuta",
+      "memory": "Efímera, de sesión"
+    }
+  },
+  {
+    "id": "assistant",
+    "name": "Asistente inteligente",
+    "color": "green",
+    "icon": "🤝",
+    "definition": "Sistema que ayuda al usuario a ejecutar tareas bajo su dirección — sugiere, redacta, resume, organiza — mientras el control lo mantiene la persona.",
+    "characteristics": [
+      "Co-pilota al humano en sus tareas",
+      "Entrega resultados que la persona revisa",
+      "Actúa solo bajo instrucción directa"
+    ],
+    "notThat": [
+      "No actúa por iniciativa propia",
+      "No persigue metas sin instrucción",
+      "No decide qué hacer con su salida"
+    ],
+    "example": "Copilot sugiriendo completar una función mientras escribes código; tú aceptas o rechazas cada sugerencia.",
+    "analogy": "Un asistente ejecutivo al que le encargas tareas una por una y le apruebas el resultado.",
+    "matrix": {
+      "autonomy": "Baja",
+      "toolUse": "Limitado, bajo pedido",
+      "planning": "No planifica; solo responde",
+      "humanIntervention": "Frecuente (valida cada paso)",
+      "taskExecution": "Asiste en tareas",
+      "memory": "De sesión o corta"
+    }
+  },
+  {
+    "id": "workflow",
+    "name": "Workflow con IA",
+    "color": "orange",
+    "icon": "⚙️",
+    "definition": "Proceso automatizado con pasos predefinidos, donde la IA ejecuta una o varias etapas dentro de un flujo diseñado previamente por un humano.",
+    "characteristics": [
+      "Secuencia fija diseñada por humanos",
+      "Disparadores y acciones automáticas",
+      "La IA es un componente de un pipeline más amplio"
+    ],
+    "notThat": [
+      "No decide la ruta — ya está diseñada",
+      "No improvisa ante situaciones nuevas",
+      "No persigue metas abiertas"
+    ],
+    "example": "Un sistema recibe correos con facturas, la IA extrae los datos y automáticamente los registra en una base de datos.",
+    "analogy": "Una línea de ensamblaje donde una estación usa IA, pero el recorrido de principio a fin ya fue diseñado.",
+    "matrix": {
+      "autonomy": "Media (dentro del flujo)",
+      "toolUse": "Sí, predefinidas por diseño",
+      "planning": "Planificación fija, hecha por humano",
+      "humanIntervention": "Mínima (solo setup)",
+      "taskExecution": "Ejecuta tareas fijas",
+      "memory": "De proceso (por ejecución)"
+    }
+  },
+  {
+    "id": "agent",
+    "name": "Agente con autonomía",
+    "color": "purple",
+    "icon": "🎯",
+    "definition": "Sistema que recibe una meta y decide por sí mismo qué pasos tomar, qué herramientas usar y cómo ajustar el plan según los resultados, dentro de límites definidos.",
+    "characteristics": [
+      "Planifica, actúa, observa y corrige",
+      "Usa herramientas externas por iniciativa",
+      "Itera hasta alcanzar la meta"
+    ],
+    "notThat": [
+      "No sigue un guion fijo",
+      "No espera instrucciones paso a paso",
+      "No se limita a responder"
+    ],
+    "example": "Un sistema al que le pides 'organízame un viaje a Lima por menos de $800' busca vuelos, compara precios, reserva y envía la confirmación.",
+    "analogy": "Un colaborador al que le das un objetivo y confías en que decide cómo lograrlo.",
+    "matrix": {
+      "autonomy": "Alta",
+      "toolUse": "Sí, decide cuáles usar",
+      "planning": "Dinámica, propia del sistema",
+      "humanIntervention": "Mínima (supervisión por objetivos)",
+      "taskExecution": "Ejecuta tareas adaptativas",
+      "memory": "Persistente, ligada a la meta"
+    }
+  }
+]
